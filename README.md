@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| **Name** | Khurram Shahzad |
-| **Roll number** | YOUR ROLL NUMBER |
+| **Name** | Meerab Afzal |
+| **Roll number** | 03 |
 | **Class** | HCCDA-AI, Batch 02 |
 
 ## What it does
